@@ -1,0 +1,50 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    dislpay: flex;
+    justify-content: ;
+    align-items: ;
+    background-color: ;
+    color: ;
+    padding: ;
+    position: ;
+}
+.logo{
+    font-size: ;
+    font-weight: ;
+}
+.nav-links{
+    display: ;
+    list-style: ;
+}
+.nav-links li{
+    margin:
+}
+.nav-links a {}
+    .text-decoration{
+
+    }
+.actions a{
+
+}
+.hamburger {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+#menu-togge{
+    display: none;
+}
+@media(max-width: 768;){
+    .nav-links{
+        display: none;
+        position:absolute;
+        top: 0;
+        left: 0;
+        bottom: ;
+        background
+    }
+}
