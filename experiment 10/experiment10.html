@@ -3,14 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Experiment 10</title>
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 10</title>
+  
 </head>
 <body>
-     <nav class"navbar" >
-        <div class"logo">shopease
-            <input type="checkbox" id="menu-toggle" class="hamburger" &>
-        </div>
-     </nav>
-    
+    <div class="card">
+        <h2>Experiment 10</h2>
+        <p id="status">Ready.</p>
+        <button type="button" id="actionBtn">Run</button>
+    </div>
+
+    <script>
+        document.getElementById("actionBtn").addEventListener("click", () => {
+            document.getElementById("status").textContent = "Updated.";
+        });
+    </script>
+</body>
+</html>
+</head>
+<body>
+    <div class="card">
+        <h2>Experiment 10</h2>
+        <p id="status">Ready.</p>
+        <button type="button" id="actionBtn">Run</button>
+    </div>
+
+    <script>
+        document.getElementById("actionBtn").addEventListener("click", () => {
+            document.getElementById("status").textContent = "Updated.";
+        });
+    </script>
 </body>
 </html>
