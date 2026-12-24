@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 9</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header, footer {
+            background-color: #1f2937;
+            color: #ffffff;
+            padding: 16px;
+            text-align: center;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            max-width: 960px;
+            margin: 24px auto;
+            padding: 0 16px;
+        }
+        .box {
+            background-color: #ffffff;
+            border: 1px solid #d1d5db;
+            padding: 16px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Experiment 9</h2>
+    </header>
+
+    <main class="grid">
+        <section class="box">
+            <h3>Section 1</h3>
+            <p>Content block one.</p>
+        </section>
+        <section class="box">
+            <h3>Section 2</h3>
+            <p>Content block two.</p>
+        </section>
+        <section class="box">
+            <h3>Section 3</h3>
+            <p>Content block three.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Lab Record</p>
+    </footer>
+</body>
+</html>
